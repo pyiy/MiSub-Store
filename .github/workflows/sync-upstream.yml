@@ -1,0 +1,13 @@
+name: sync-upstream
+# This file exists only to neutralize the ghost schedule of the deleted workflow.
+# It is disabled via API right after creation; do not re-enable.
+on:
+  schedule:
+    - cron: "38 4 * * *"
+  workflow_dispatch:
+jobs:
+  disabled:
+    runs-on: ubuntu-latest
+    steps:
+      - name: intentionally disabled
+        run: echo "ghost schedule neutralized"
